@@ -1,0 +1,32 @@
+[
+    {
+        "question": "What CSS stands for?",
+        "options": [
+            "Computer Style Sheets",
+            "Cascading Style Sheets",
+            "Creative Style System",
+            "Colorful Style Sheets"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "What HTML stands for?",
+        "options": [
+            "Hyper Text Markup Language",
+            "High Text Machine Language",
+            "Hyperlinks and Text Markup Language",
+            "None of these"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Which is used to style web pages?",
+        "options": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+        ],
+        "answer": 1
+    }
+]
